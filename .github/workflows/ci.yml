@@ -13,6 +13,7 @@ jobs:
   build-odoo:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         include:
           # /!\ python version below 3.11 are not supported anymore
